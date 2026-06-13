@@ -364,7 +364,32 @@ function App() {
           <h3>Total: ₹{totalAmount}</h3>
         </aside>
         
-      </main>
+      </main><section className="about-101">
+      <div className="about-102">
+        <div className="about-103">
+          <h2>About Our Women's Wear Website</h2>
+          <p>
+            Welcome to our collection buying platform. We help customers find the best
+            new and used collection with trusted details, clear pricing, and easy
+            booking options.
+          </p>
+          <p>
+            latest Women’s fashion collections including casual wear, 
+            formal wear, party wear, sportswear, and accessories. Our 
+            Women’s wear website offers stylish, comfortable, and affordable 
+            outfits for every occasion.
+          </p>
+
+          <button className="about-104">Explore Collection</button>
+        </div>
+
+        <div className="about-105">
+          <img src={dress1} alt="Swetha" className="about-106" ></img>
+          <img src={dress2} alt="Varshu" className="about-107"></img>
+          <img src={dress3} alt="Indhu" className="about-108"></img>
+        </div>
+      </div>
+    </section>
       <footer className="footer">
   <p>© 2026 SVI Shop| Created by Swetha,Varshini,Indhu</p>
 </footer>
