@@ -330,51 +330,32 @@ body {
   grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
+.about-105 {
+  width: 45%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
 
 .about-105 img {
   width: 100%;
-  height: 190px;
+  height: 230px;
   object-fit: cover;
+  object-position: center;
   border-radius: 18px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-  transition: 0.3s;
+  display: block;
 }
 
-.about-105 img:hover {
-  transform: scale(1.05);
-}
-
-.about-106 {
-  grid-column: span 2;
-}
-
-.about-107 {
-  height: 50px;
-}
-
+/* make all photo classes same */
+.about-106,
+.about-107,
 .about-108 {
-  height: 50px;
+  height: 230px;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
-  .about-102 {
-    flex-direction: column;
-  }
-
-  .about-103 h2 {
-    font-size: 30px;
-  }
-
   .about-105 {
+    width: 100%;
     grid-template-columns: 1fr;
-  }
-
-  .about-106 {
-    grid-column: span 1;
-  }
-
-  .about-105 img {
-    height: 220px;
   }
 }

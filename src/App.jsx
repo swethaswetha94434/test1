@@ -28,6 +28,10 @@ import dress26 from "./assets/dress26.jpeg";
 import dress27 from "./assets/dress27.jpeg";
 import dress28 from "./assets/dress28.jpeg";
 import dress29 from "./assets/dress29.jpeg";
+import dress30 from "./assets/dress30.jpeg";
+import dress31 from "./assets/dress31.jpeg";
+import dress32 from "./assets/dress32.jpeg";
+
 
 function App() {
   // Products are added directly in code. No Add Product form/card is shown.
@@ -384,9 +388,9 @@ function App() {
         </div>
 
         <div className="about-105">
-          <img src={dress1} alt="Swetha" className="about-106" ></img>
-          <img src={dress2} alt="Varshu" className="about-107"></img>
-          <img src={dress3} alt="Indhu" className="about-108"></img>
+          <img src={dress30} alt="dress30" className="about-106" ></img>
+          <img src={dress31} alt="dress31" className="about-107"></img>
+          <img src={dress32} alt="dress32" className="about-108"></img>
         </div>
       </div>
     </section>
